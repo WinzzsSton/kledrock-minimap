@@ -1,0 +1,68 @@
+# Скрывать аксессуары от самого владельца (иначе в виде от первого лица они перекрывают обзор)
+hide-from-owner: true
+
+# Как добавить новый аксессуар: скопируй блок ниже, поменяй id и параметры, затем /accessory reload
+#
+# slot        - любое название слота. Один игрок может носить только ОДИН аксессуар на каждый slot.
+#               Примеры: HEAD, FACE, BACK, SHOULDER ... (придумывай свои)
+# material    - предмет-основа (PAPER, STICK и т.д.)
+# custom-model-data - число для ресурспака (старый способ, до 1.21.4)
+# item-model  - "namespace:path" для ресурспака (1.21.2+). Если указан, используется вместо custom-model-data
+# permission  - необязательно. Без него доступно всем
+# offset      - смещение [x, y, z] относительно точки посадки на игроке (подбирается в игре)
+# scale       - размер модели
+# transform   - NONE, HEAD, FIXED, GROUND, GUI, THIRDPERSON_RIGHTHAND и т.д.
+accessories:
+  pot_hat:
+    name: "<white>Горшок"
+    slot: HEAD
+    material: PAPER
+    item-model: "axhats:pot_hat"
+    offset: [0.0, -0.05, 0.0]
+    scale: 0.625
+    transform: HEAD
+
+  chicken_hat:
+    name: "<white>Курица"
+    slot: HEAD
+    material: PAPER
+    item-model: "axhats:chicken_hat"
+    offset: [0.0, -0.05, 0.0]
+    scale: 0.625
+    transform: HEAD
+
+  diving_helmet:
+    name: "<white>Водолазный шлем"
+    slot: HEAD
+    material: PAPER
+    item-model: "axhats:diving_helmet"
+    offset: [0.0, -0.05, 0.0]
+    scale: 0.625
+    transform: HEAD
+
+  flight_hat:
+    name: "<white>Лётная шапка"
+    slot: HEAD
+    material: PAPER
+    item-model: "axhats:flight_hat"
+    offset: [0.0, -0.05, 0.0]
+    scale: 0.625
+    transform: HEAD
+
+  military_helmet:
+    name: "<white>Военная каска"
+    slot: HEAD
+    material: PAPER
+    item-model: "axhats:military_helmet"
+    offset: [0.0, -0.05, 0.0]
+    scale: 0.625
+    transform: HEAD
+
+  motorcycle_helmet:
+    name: "<white>Мотошлем"
+    slot: HEAD
+    material: PAPER
+    item-model: "axhats:motorcycle_helmet"
+    offset: [0.0, -0.05, 0.0]
+    scale: 0.625
+    transform: HEAD

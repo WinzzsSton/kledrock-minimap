@@ -1,0 +1,18 @@
+name: Accessories
+version: 1.0.0
+main: ru.example.accessories.AccessoriesPlugin
+api-version: "1.21"
+description: Носимые аксессуары через ItemDisplay
+
+commands:
+  accessory:
+    description: Меню аксессуаров
+    aliases: [acc, accessories]
+
+permissions:
+  accessories.use:
+    description: Пользоваться меню аксессуаров
+    default: true
+  accessories.admin:
+    description: Перезагрузка конфига
+    default: op

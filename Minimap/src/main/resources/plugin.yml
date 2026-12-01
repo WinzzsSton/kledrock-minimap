@@ -1,0 +1,15 @@
+name: Minimap
+version: 1.0.0
+main: ru.example.minimap.MinimapPlugin
+api-version: "1.21"
+description: Миникарта в левой руке, обновляется в реальном времени
+
+commands:
+  minimap:
+    description: Миникарта
+    aliases: [mm]
+
+permissions:
+  minimap.use:
+    description: Пользоваться миникартой
+    default: true
